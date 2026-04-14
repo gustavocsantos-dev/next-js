@@ -1,0 +1,21 @@
+.main {
+  max-width: 48rem;
+  margin: 0 auto;
+}
+
+.linkBtn{
+    color: white;
+    text-decoration: none;
+    font-size: 1.08rem;
+    border: 1px solid white;
+    border-radius: 10px;
+    text-align: start;
+    padding: 0.8rem 2rem 0.8rem 2rem
+}
+
+.btnDiv{
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  grid-template-rows: auto;
+  gap: 1rem;
+}
